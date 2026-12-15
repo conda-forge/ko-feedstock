@@ -1,5 +1,5 @@
 context:
-  version: "0.19.1"
+  version: "0.19.2"
 
 package:
   name: ko
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/ko-build/ko/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 7accc1f4ad074285086573b084387bef5871872ef16e3f292d5818a99e4feeae
+  sha256: fd032016f8f121f39908302e9bb5bb5e2458c894ea8eb0aa9fc1a440c3ca4eb0
 
 build:
   number: 0
